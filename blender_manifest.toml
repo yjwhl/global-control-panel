@@ -1,0 +1,37 @@
+schema_version = "1.0.0"
+
+# Example of manifest file for a Blender extension.
+# Change the values according to your extension.
+id = "global_control_panel"
+version = "1.1.1"
+name = "Global Control Panel"
+tagline = "Custom control panel for any property with keyframe support"
+maintainer = "匹宙Plumb"
+type = "add-on"
+
+# Optional: tag list defined by Blender and server, see:
+# https://docs.blender.org/manual/en/dev/advanced/extensions/tags.html
+tags = ["Animation", "Rigging", "User Interface"]
+
+# Minimum supported Blender version - use at least 4.2.0.
+# Tested on Blender 4.2, 4.5 LTS, and 5.0.
+blender_version_min = "4.2.0"
+
+# License conforming to https://spdx.org/licenses/ (use "SPDX:" prefix)
+# https://docs.blender.org/manual/en/dev/advanced/extensions/licenses.html
+license = ["SPDX:GPL-3.0-or-later"]
+
+# Required by some licenses. Must be "Year Name" or "Year-Year Name".
+copyright = ["2026 匹宙Plumb"]
+
+# Link to the bug tracker / source repository.
+website = "https://github.com/yjwhl/global-control-panel/issues"
+
+# Optional: list of supported platforms. If omitted, the extension is
+# available on all operating systems.
+# platforms = ["windows-x64", "macos-arm64", "linux-x64"]
+
+# Optional: add-ons can list which resources they require. This add-on only
+# manipulates Blender data and needs no special permissions, so this is omitted.
+# [permissions]
+# files = "Short explanation of why files access is needed"
